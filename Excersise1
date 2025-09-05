@@ -1,0 +1,10 @@
+# Code created by Martin Rincon
+# 9C 5/09/2025
+# naming
+
+student_name = "Martin Rincon"
+age = 14
+City = "Cali"
+counter = 0
+counter += 1
+print("Hello I am", student_name, "I'm", age,"years old, and I live in", City)
